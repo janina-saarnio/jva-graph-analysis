@@ -17,7 +17,7 @@ JVA-analysis/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
-├── JVA-reproducible_example_notebook.ipynb
+├── JVA_reproducible_example_notebook.ipynb
 ```
 
 | File | Purpose |
