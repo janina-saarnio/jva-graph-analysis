@@ -6,6 +6,8 @@ Saarnio, J., Fink, L., Tuomisto, S., & Simola, J. (2026, *under review*). Graph�
 
 Please cite the paper if you use this code.
 
+The original code was co-developed with Aalto University Research Software Engineer team (Aalto Scientific Computing). 
+
 The example notebook demonstrates how to identify and characterize joint visual attention (JVA) using graph theory. It generates synthetic eye-tracking data for six people looking at a shared surface. 
 
 The study data are not public; this notebook does not reproduce the figures or results in the paper.
@@ -13,7 +15,7 @@ The study data are not public; this notebook does not reproduce the figures or r
 ## Repository contents
 
 ```text
-JVA-analysis/
+jva-graph-analysis/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
@@ -68,4 +70,4 @@ The default JVA thresholds are 5 cm and 2 s.
 
 ## Use of generative AI
 
-The original code was co-developed with Aalto University Research Software Engineer team (Aalto Scientific Computing). Generative AI tools (OpenAI ChatGPT [GPT-6 Sol and GPT-6 Astra]) were used to assist with notebook development, debugging, and documentation and to assist with the preparation of the README.md and requirements.txt files. The notebook was manually reviewed and tested by the authors.
+Generative AI tools (OpenAI ChatGPT [GPT-6 Sol and GPT-6 Astra]) were used to assist with notebook development, debugging, and documentation and to assist with the preparation of the README.md and requirements.txt files. The notebook was manually reviewed and tested by the authors.
